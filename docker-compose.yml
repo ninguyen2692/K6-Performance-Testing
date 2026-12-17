@@ -1,0 +1,22 @@
+# Local nopCommerce for the final exam 01 tests. Open http://localhost:8080.
+# The credentials are for this local throwaway database only.
+name: nopcommerce-k6
+
+services:
+  web:
+    image: nopcommerceteam/nopcommerce:4.90.8
+    ports:
+      - "8080:80"
+    depends_on:
+      db:
+        condition: service_healthy
+
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_PASSWORD: nopCommerce_db_password
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 3s
+      timeout: 3s
+      retries: 20

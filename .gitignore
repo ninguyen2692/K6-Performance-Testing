@@ -1,0 +1,17 @@
+# k6 output and local diagnostics
+results/*
+!results/.gitkeep
+
+# Local test accounts and browser recordings may contain credentials or tokens.
+data/register_accounts.csv
+recordings/*
+!recordings/.gitkeep
+archive/register_accounts.csv
+archive/localhost.js
+archive/k6-browser-debug.log
+
+# Local environment settings
+.env
+.env.*
+!.env.example
+

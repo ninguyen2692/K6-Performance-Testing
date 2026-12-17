@@ -1,0 +1,26 @@
+{
+  "skills": {
+    "k6": {
+      "commit": "8fb72a527961f05e708f53d2a0500709e12d7970",
+      "computedHash": "64134d01f65a7eac154b8cab18a0cbb761ba5c1fb1b275ba7f9590ca4cfdb35a",
+      "skillPath": "skills/grafana-k6/k6/SKILL.md",
+      "source": "grafana/skills",
+      "sourceType": "github"
+    },
+    "k6-perf-test-website": {
+      "commit": "8fb72a527961f05e708f53d2a0500709e12d7970",
+      "computedHash": "63494b063d0db3762e68122afde4f8f4728cac486c4d3d81af94c8f02fb55c27",
+      "skillPath": "skills/grafana-k6/k6-perf-test-website/SKILL.md",
+      "source": "grafana/skills",
+      "sourceType": "github"
+    },
+    "k6-test-maintenance": {
+      "commit": "8fb72a527961f05e708f53d2a0500709e12d7970",
+      "computedHash": "e877c9057b6ef2240fb4dccbfd71393137805235d861af4c3de6371bbeab6ca8",
+      "skillPath": "skills/grafana-k6/k6-test-maintenance/SKILL.md",
+      "source": "grafana/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

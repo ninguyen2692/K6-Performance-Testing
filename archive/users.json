@@ -1,0 +1,24 @@
+{
+  "users": [
+    { "firstName": "An", "lastName": "Nguyen", "email": "user1@test.com", "password": "User@1234" },
+    { "firstName": "Binh", "lastName": "Tran", "email": "user2@test.com", "password": "User@1234" },
+    { "firstName": "Chi", "lastName": "Le", "email": "user3@test.com", "password": "User@1234" },
+    { "firstName": "Dung", "lastName": "Pham", "email": "user4@test.com", "password": "User@1234" },
+    { "firstName": "Em", "lastName": "Hoang", "email": "user5@test.com", "password": "User@1234" },
+    { "firstName": "Giang", "lastName": "Phan", "email": "user6@test.com", "password": "User@1234" },
+    { "firstName": "Hai", "lastName": "Vu", "email": "user7@test.com", "password": "User@1234" },
+    { "firstName": "Khanh", "lastName": "Dang", "email": "user8@test.com", "password": "User@1234" },
+    { "firstName": "Linh", "lastName": "Bui", "email": "user9@test.com", "password": "User@1234" },
+    { "firstName": "Minh", "lastName": "Do", "email": "user10@test.com", "password": "User@1234" },
+    { "firstName": "Nam", "lastName": "Ho", "email": "user11@test.com", "password": "User@1234" },
+    { "firstName": "Oanh", "lastName": "Ngo", "email": "user12@test.com", "password": "User@1234" },
+    { "firstName": "Phuc", "lastName": "Duong", "email": "user13@test.com", "password": "User@1234" },
+    { "firstName": "Quang", "lastName": "Ly", "email": "user14@test.com", "password": "User@1234" },
+    { "firstName": "Son", "lastName": "Truong", "email": "user15@test.com", "password": "User@1234" },
+    { "firstName": "Thao", "lastName": "Vo", "email": "user16@test.com", "password": "User@1234" },
+    { "firstName": "Uyen", "lastName": "Dinh", "email": "user17@test.com", "password": "User@1234" },
+    { "firstName": "Vinh", "lastName": "Trinh", "email": "user18@test.com", "password": "User@1234" },
+    { "firstName": "Xuan", "lastName": "Luu", "email": "user19@test.com", "password": "User@1234" },
+    { "firstName": "Yen", "lastName": "Dao", "email": "user20@test.com", "password": "User@1234" }
+  ]
+}
