@@ -20,7 +20,7 @@ export const options = {
           executor: 'constant-arrival-rate',
           rate: 5,
           timeUnit: '1s',
-          duration: '10s',
+          duration: '30s',
           preAllocatedVUs: userCount,
           maxVUs: userCount,
         },
