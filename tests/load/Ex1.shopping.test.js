@@ -38,7 +38,7 @@ const metrics = {
 // Test configuration
 const isSmoke = __ENV.SMOKE === '1';
 
-const shoppingVus = isSmoke ? 1 : 5;
+const shoppingVus = isSmoke ? 1 : 10;
 const iterationsPerVu = isSmoke ? 1 : 5;
 
 const forceAddToCart = isSmoke;
@@ -53,7 +53,6 @@ export const options = {
 
       vus: shoppingVus,
       iterations: iterationsPerVu,
-
       maxDuration: isSmoke ? '2m' : '5m',
       gracefulStop: '30s',
 
