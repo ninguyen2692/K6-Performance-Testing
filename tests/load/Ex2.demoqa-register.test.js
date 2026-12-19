@@ -8,7 +8,7 @@ const isSmoke = __ENV.SMOKE === '1';
 export const options = {
   scenarios: {
     demoqa_register: {
-      executor: 'shared-iterations',
+      executor: 'per-vu-iterations',
       vus: isSmoke ? 1 : 5,
       iterations: isSmoke ? 1 : 5,
     },
